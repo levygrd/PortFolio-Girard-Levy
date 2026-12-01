@@ -12,7 +12,7 @@ Bienvenue sur le dépôt de mon portfolio personnel, présentant mes projets, me
 
 * **HTML5**
 * **CSS3**
-* **JavaScript** *(supprime ou adapte cette ligne selon ton projet)*
+* **JavaScript**
 
 ## 📁 Structure du projet
 
